@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+outputs/
+data/
+dataset/
+Avenue/
+Avenue_Dataset/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.mat
+*.npy
+*.npz
+*.pkl
+*.pickle
